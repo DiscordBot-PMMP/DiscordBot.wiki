@@ -28,7 +28,7 @@ Now after setting up the username/avatar you need to `copy` using the copy butto
 
 ![Stage6](https://github.com/JaxkDev/DiscordBot/raw/master/wiki/Stage6.png)
 
-**!!! NOTE, DO NOT EVER SHARE THIS TOKEN WITH ANYONE, ANYWHERE IF YOU DO BY ACCIDENT OR FORCED, RETURN TO THIS DASHBOARD AND PRESS REGENERATE ASAP !!!**
+**!!! NOTE, DO NOT EVER SHARE THIS TOKEN WITH ANYONE, ANYWHERE. IF YOU DO BY ACCIDENT OR FORCED, RETURN TO THIS DASHBOARD AND PRESS REGENERATE ASAP !!!**
 
 After you've copied your token into the config you now need to scroll down on the dashboard and enable these two options:
 (Don't forget to press save !)
@@ -40,9 +40,11 @@ and then visit this site:
 
 https://discordapi.com/permissions.html#100416
 
-**THIS STAGE IS VITAL, IF YOU GIVE THE BOT MORE PERMISSIONS THEN WHAT IS ALREADY RECOMMENDED THEN IF SOMEONE OBTAINS THE BOT TOKEN THEY CAN DO WHATEVER THEY WANT INCLUDING DELETING THE SERVER IF YOU GIVE THE BOT SOME EXTRA PERMISSIONS ON INVITE OR IN DISCORD.**
+**IMPORTANT SECURITY NOTICE, **If you give the bot more permissions then what is listed below you are taking a big risk, if a rouge developer that has access to the token in the config file they can do everything that you let them do via the permissions you give the bot on invite and in discord, this includes any permissions in the roles you give to the bot.
 
-**Only the following permissions are required:**
+**You have been warned.**
+
+*Only the following permissions are required:*
 - Read Messages
 - Send Messages
 - Attach Files
