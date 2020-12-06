@@ -40,7 +40,7 @@ and then visit this site:
 
 https://discordapi.com/permissions.html#100416
 
-**IMPORTANT SECURITY NOTICE, **If you give the bot more permissions then what is listed below you are taking a big risk, if a rouge developer that has access to the token in the config file they can do everything that you let them do via the permissions you give the bot on invite and in discord, this includes any permissions in the roles you give to the bot.
+**IMPORTANT SECURITY NOTICE,** If you give the bot more permissions then what is listed below you are taking a big risk, if a rouge developer that has access to the token in the config file they can do everything that you let them do via the permissions you give the bot on invite and in discord, this includes any permissions in the roles you give to the bot.
 
 **You have been warned.**
 
