@@ -38,10 +38,18 @@ After you've copied your token into the config you now need to scroll down on th
 And that's the hard part done, now you just need to get the client ID from earlier (Press the general information tab on far left to go back and get it)
 and then visit this site:
 
-https://discordapi.com/permissions.html#201825345
+https://discordapi.com/permissions.html#100416
 
-Note the permissions are already set to what is suggested, so just paste the client ID into the text field at the bottom then click the link to invite the bot to as many of your server as you like !
+**THIS STAGE IS VITAL, IF YOU GIVE THE BOT MORE PERMISSIONS THEN WHAT IS ALREADY RECOMMENDED THEN IF SOMEONE OBTAINS THE BOT TOKEN THEY CAN DO WHATEVER THEY WANT INCLUDING DELETING THE SERVER IF YOU GIVE THE BOT SOME EXTRA PERMISSIONS ON INVITE OR IN DISCORD.**
 
+**Only the following permissions are required:**
+- Read Messages
+- Send Messages
+- Attach Files
+- Read Message History
+- Add Reactions
+
+*Note the requirements may change in the future, you will be notified when more/less permissions are required.*
 
 
 I Hope this helped, modifications are welcome if you think somethings not clear or accurate.
