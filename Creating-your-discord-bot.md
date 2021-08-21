@@ -38,20 +38,13 @@ After you've copied your token into the config you now need to scroll down on th
 And that's the hard part done, now you just need to get the client ID from earlier (Press the general information tab on far left to go back and get it)
 and then visit this site:
 
-https://discordapi.com/permissions.html#100416
+https://discordapi.com/permissions.html#97377473
 
-**IMPORTANT SECURITY NOTICE,** If you give the bot more permissions then what is listed below you are taking a big risk, if a rouge developer that has access to the token in the config file they can do everything that you let them do via the permissions you give the bot on invite and in discord, this includes any permissions in the roles you give to the bot.
+**IMPORTANT SECURITY NOTICE** You may have to give the bot extra permissions via a role inside discord for example `Manage Roles` if your using a plugin to give/take user roles.
+
+PLEASE PLEASE Note if the bots token is stolen/leaked immediately regenerate the token or kick the bot from important discord servers to minimise any risk of users taking advantage of the permissions the bot has.
 
 **You have been warned.**
-
-*Only the following permissions are required:*
-- Read Messages
-- Send Messages
-- Attach Files
-- Read Message History
-- Add Reactions
-
-*Note the requirements may change in the future, you will be notified when more/less permissions are required.*
 
 
 I Hope this helped, modifications are welcome if you think somethings not clear or accurate.
