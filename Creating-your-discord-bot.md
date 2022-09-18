@@ -30,15 +30,14 @@ Now after setting up the username/avatar you need to `copy` using the copy butto
 
 **!!! NOTE, DO NOT EVER SHARE THIS TOKEN WITH ANYONE, ANYWHERE. IF YOU DO BY ACCIDENT OR FORCED, RETURN TO THIS DASHBOARD AND PRESS REGENERATE ASAP !!!**
 
-After you've copied your token into the config you now need to scroll down on the dashboard and enable these two options:
+After you've copied your token into the config you now need to scroll down on the dashboard and enable these three options:
 (Don't forget to press save !)
-
-![Stage7](https://github.com/JaxkDev/DiscordBot/raw/stable/wiki/Stage7.png)
+<img width="600" alt="Stage 7" src="https://user-images.githubusercontent.com/25908768/190893360-d29a3dfe-b65e-4101-8a5e-fe14931b611a.png">
 
 And that's the hard part done, now you just need to get the client ID from earlier (Press the general information tab on far left to go back and get it)
 and then visit this site:
 
-https://discordapi.com/permissions.html#97377473
+https://discordapi.com/permissions.html#275080273089
 
 **IMPORTANT SECURITY NOTICE** You may have to give the bot extra permissions via a role inside discord for example `Manage Roles` if your using a plugin to give/take user roles.
 
