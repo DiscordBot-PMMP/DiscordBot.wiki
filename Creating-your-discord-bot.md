@@ -32,6 +32,7 @@ Now after setting up the username/avatar you need to `copy` using the copy butto
 
 After you've copied your token into the config you now need to scroll down on the dashboard and enable these three options:
 (Don't forget to press save !)
+
 <img width="600" alt="Stage 7" src="https://user-images.githubusercontent.com/25908768/190893360-d29a3dfe-b65e-4101-8a5e-fe14931b611a.png">
 
 And that's the hard part done, now you just need to get the client ID from earlier (Press the general information tab on far left to go back and get it)
